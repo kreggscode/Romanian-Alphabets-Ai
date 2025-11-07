@@ -1,0 +1,256 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Romanian Alphabets AI - Learn Romanian with AI</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, sans-serif;
+            line-height: 1.6;
+            color: #333;
+            background: linear-gradient(135deg, #002B7F 0%, #FCD116 50%, #CE1126 100%);
+            min-height: 100vh;
+        }
+
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 20px;
+        }
+
+        header {
+            text-align: center;
+            padding: 60px 20px;
+            color: white;
+        }
+
+        .logo {
+            font-size: 100px;
+            margin-bottom: 20px;
+            animation: float 3s ease-in-out infinite;
+        }
+
+        @keyframes float {
+            0%, 100% { transform: translateY(0px); }
+            50% { transform: translateY(-20px); }
+        }
+
+        h1 {
+            font-size: 3em;
+            margin-bottom: 10px;
+            text-shadow: 2px 2px 4px rgba(0,0,0,0.3);
+        }
+
+        .subtitle {
+            font-size: 1.5em;
+            opacity: 0.9;
+            margin-bottom: 30px;
+        }
+
+        .cta-button {
+            display: inline-block;
+            padding: 15px 40px;
+            background: white;
+            color: #002B7F;
+            text-decoration: none;
+            border-radius: 50px;
+            font-weight: bold;
+            font-size: 1.2em;
+            transition: transform 0.3s, box-shadow 0.3s;
+            box-shadow: 0 10px 30px rgba(0,0,0,0.3);
+        }
+
+        .cta-button:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 15px 40px rgba(0,0,0,0.4);
+        }
+
+        .features {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 30px;
+            margin: 60px 0;
+        }
+
+        .feature-card {
+            background: rgba(255, 255, 255, 0.95);
+            padding: 30px;
+            border-radius: 20px;
+            box-shadow: 0 10px 30px rgba(0,0,0,0.2);
+            transition: transform 0.3s;
+        }
+
+        .feature-card:hover {
+            transform: translateY(-10px);
+        }
+
+        .feature-icon {
+            font-size: 3em;
+            margin-bottom: 15px;
+        }
+
+        .feature-card h3 {
+            color: #002B7F;
+            margin-bottom: 10px;
+            font-size: 1.5em;
+        }
+
+        .feature-card p {
+            color: #666;
+            line-height: 1.8;
+        }
+
+        .screenshots {
+            text-align: center;
+            padding: 60px 20px;
+            background: rgba(255, 255, 255, 0.1);
+            backdrop-filter: blur(10px);
+            border-radius: 20px;
+            margin: 40px 0;
+        }
+
+        .screenshots h2 {
+            color: white;
+            font-size: 2.5em;
+            margin-bottom: 40px;
+        }
+
+        footer {
+            text-align: center;
+            padding: 40px 20px;
+            color: white;
+            background: rgba(0, 0, 0, 0.3);
+            margin-top: 60px;
+        }
+
+        footer a {
+            color: white;
+            text-decoration: none;
+            margin: 0 15px;
+            transition: opacity 0.3s;
+        }
+
+        footer a:hover {
+            opacity: 0.7;
+        }
+
+        .stats {
+            display: flex;
+            justify-content: space-around;
+            flex-wrap: wrap;
+            margin: 40px 0;
+            gap: 20px;
+        }
+
+        .stat-item {
+            text-align: center;
+            color: white;
+        }
+
+        .stat-number {
+            font-size: 3em;
+            font-weight: bold;
+            display: block;
+        }
+
+        .stat-label {
+            font-size: 1.2em;
+            opacity: 0.9;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <header>
+            <div class="logo">🇷🇴</div>
+            <h1>Romanian Alphabets AI</h1>
+            <p class="subtitle">Master Romanian Language with AI-Powered Learning</p>
+            <a href="https://play.google.com/store/apps/details?id=com.kreggscode.romanianalphabets" class="cta-button">
+                📱 Download Now
+            </a>
+        </header>
+
+        <div class="stats">
+            <div class="stat-item">
+                <span class="stat-number">31</span>
+                <span class="stat-label">Letters</span>
+            </div>
+            <div class="stat-item">
+                <span class="stat-number">5</span>
+                <span class="stat-label">Learning Modes</span>
+            </div>
+            <div class="stat-item">
+                <span class="stat-number">AI</span>
+                <span class="stat-label">Powered Chat</span>
+            </div>
+        </div>
+
+        <div class="features">
+            <div class="feature-card">
+                <div class="feature-icon">📚</div>
+                <h3>Interactive Alphabet</h3>
+                <p>Learn all 31 Romanian letters with pronunciation guides, examples, and audio hints. Each letter comes with detailed explanations and real-world usage.</p>
+            </div>
+
+            <div class="feature-card">
+                <div class="feature-icon">📸</div>
+                <h3>AI Scanner</h3>
+                <p>Use your camera to scan objects and get instant Romanian translations powered by Google ML Kit. Perfect for learning vocabulary in real-world contexts.</p>
+            </div>
+
+            <div class="feature-card">
+                <div class="feature-icon">💬</div>
+                <h3>AI Chat Assistant</h3>
+                <p>Chat with an AI expert about Romanian language, culture, history, and traditions. Get instant answers to your questions with Pollinations AI.</p>
+            </div>
+
+            <div class="feature-card">
+                <div class="feature-icon">🏛️</div>
+                <h3>Cultural Insights</h3>
+                <p>Explore Romanian history, cuisine, traditions, and famous personalities. Understand the rich heritage behind the language.</p>
+            </div>
+
+            <div class="feature-card">
+                <div class="feature-icon">✨</div>
+                <h3>Beautiful Design</h3>
+                <p>Enjoy a stunning glassmorphic UI with smooth animations, edge-to-edge design, and a floating navigation bar for seamless learning.</p>
+            </div>
+
+            <div class="feature-card">
+                <div class="feature-icon">🚀</div>
+                <h3>Fast & Offline</h3>
+                <p>Access alphabet and culture content offline. AI features work online with fast response times thanks to optimized architecture.</p>
+            </div>
+        </div>
+
+        <div class="screenshots">
+            <h2>Experience Romanian Learning</h2>
+            <p style="color: white; font-size: 1.2em; opacity: 0.9;">
+                Immerse yourself in the Romanian language with our premium, AI-powered learning experience.
+                From complete beginners to advanced learners, Romanian Alphabets AI adapts to your needs.
+            </p>
+        </div>
+
+        <footer>
+            <p style="margin-bottom: 20px; font-size: 1.2em;">
+                Start your Romanian learning journey today!
+            </p>
+            <div>
+                <a href="privacy.html">Privacy Policy</a>
+                <a href="terms.html">Terms & Conditions</a>
+                <a href="mailto:kreg9da@gmail.com">Contact Us</a>
+            </div>
+            <p style="margin-top: 20px; opacity: 0.7;">
+                © 2024 Romanian Alphabets AI by KreggsCode. All rights reserved.
+            </p>
+        </footer>
+    </div>
+</body>
+</html>
